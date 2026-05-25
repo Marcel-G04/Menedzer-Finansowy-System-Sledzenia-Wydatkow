@@ -83,19 +83,6 @@ Zawiera:
 📋 Wszystkie | 📉 Wydatki | 📈 Przychody | ✏️ Edytuj | 🗑️ Usuń | 💾 Eksportuj
 ```
 
-## 📊 Wymagania (Ocena 5.0)
-
-✅ **Pobieranie danych od użytkownika** - Formularz dodawania i edycji transakcji  
-✅ **Przetworzenie danych** - Filtrowanie, sortowanie, obliczenia, eksport  
-✅ **Menu z opcjami** - Interfejs GUI z 10 przyciskami i dialogami  
-✅ **Funkcje wbudowane i własne** - sum(), max(), min(), len(), list comprehension, lambda  
-✅ **Listy i słowniki** - Kompleksowa struktura danych dla transakcji  
-✅ **Kilka modułów** - main.py, operations.py, statistics.py, file_handler.py  
-✅ **Zapis/odczyt pliku** - JSON + CSV + TXT (eksport wieloformatowy)
-✅ **Edycja danych** - Pełna edycja istniejących transakcji
-✅ **Zaawansowane filtrowanie** - Po typie, kategorii, indywidualnym ID
-✅ **Raportowanie** - Szczegółowe raporty finansowe z eksportem  
-
 ## 🔧 Technologie
 
 - **Python 3.x**
